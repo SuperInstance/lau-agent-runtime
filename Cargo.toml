@@ -4,6 +4,7 @@ version = "0.1.0"
 edition = "2021"
 description = "Self-compiling agent runtime — agents build their own interpreters, compilers, and runtimes"
 license = "MIT"
+repository = "https://github.com/SuperInstance/lau-agent-runtime"
 
 [dependencies]
 serde = { version = "1", features = ["derive"] }
